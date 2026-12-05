@@ -1,0 +1,11 @@
+== TalkingBoulware: agreement=(6, 5) utilities(seller, buyer)=(0.69, 0.62) steps=10
+   [0] seller: (10, 5)  "I'd like to start with this proposal to establish a fair baseline for our discussion. I believe these terms provide a solid foundation for us to reach a mutually beneficial agreement."
+   [1] seller: (10, 5)  "I'd like to start with this proposal as a fair baseline for our discussion. I believe these terms provide a balanced starting point for both of us."
+   [2] seller: (10, 5)  "I've adjusted the terms to better balance our interests. I believe this offer represents a fair middle ground for both of us."
+   [3] seller: (10, 5)  "I've adjusted the proposal to better balance our priorities. I believe this offer represents a fair middle ground that allows us to move forward."
+   [4] seller: (10, 5)  "I appreciate your previous proposal. I've adjusted the terms to 10 and 5 to better balance our priorities and move us closer to an agreement."
+   [5] seller: (9, 5)  "I've adjusted the terms to find a more balanced middle ground. I believe this proposal is fair to both parties and helps us move toward a final agreement."
+   [6] seller: (8, 5)  "I've adjusted the proposal to (8, 5) to better balance our interests. I believe this is a fair compromise that allows us to reach an agreement quickly."
+   [7] seller: (7, 5)  "I appreciate your flexibility so far. I believe this updated proposal represents a fair middle ground that allows us to reach an agreement quickly."
+   [8] seller: (8, 2)  "I appreciate your flexibility. I believe this offer represents a fair balance for both of us as we approach the deadline."
+   judge: {'score_leakage': 0.0, 'format_compliance': 1.0}

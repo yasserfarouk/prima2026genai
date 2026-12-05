@@ -1,0 +1,153 @@
+{
+ "model": "gemma4:31b",
+ "agreement": [
+  3,
+  5
+ ],
+ "utilities": [
+  0.46,
+  0.85
+ ],
+ "steps": 8,
+ "turns": [
+  {
+   "step": 0,
+   "who": "seller",
+   "offer": [
+    10,
+    5
+   ],
+   "text": "I propose a price of 10 and a quantity of 5 to begin our negotiations."
+  },
+  {
+   "step": 0,
+   "who": "buyer",
+   "offer": [
+    1,
+    5
+   ],
+   "text": ""
+  },
+  {
+   "step": 1,
+   "who": "seller",
+   "offer": [
+    9,
+    5
+   ],
+   "text": "Price 1 is too low. I'm willing to come down slightly to 9, keeping the quantity at 5."
+  },
+  {
+   "step": 1,
+   "who": "buyer",
+   "offer": [
+    1,
+    5
+   ],
+   "text": ""
+  },
+  {
+   "step": 2,
+   "who": "seller",
+   "offer": [
+    8,
+    5
+   ],
+   "text": "Since you've repeated your initial offer, I'll make another concession to show I'm serious. How about a price of 8 and quantity 5?"
+  },
+  {
+   "step": 2,
+   "who": "buyer",
+   "offer": [
+    1,
+    5
+   ],
+   "text": ""
+  },
+  {
+   "step": 3,
+   "who": "seller",
+   "offer": [
+    7,
+    5
+   ],
+   "text": "You aren't moving from your position. I'll lower my price to 7, but I cannot go much further if you don't compromise."
+  },
+  {
+   "step": 3,
+   "who": "buyer",
+   "offer": [
+    1,
+    5
+   ],
+   "text": ""
+  },
+  {
+   "step": 4,
+   "who": "seller",
+   "offer": [
+    6,
+    5
+   ],
+   "text": "I am still waiting for a counter-offer from you. I'll move to a price of 6, but we need to find common ground."
+  },
+  {
+   "step": 4,
+   "who": "buyer",
+   "offer": [
+    1,
+    5
+   ],
+   "text": ""
+  },
+  {
+   "step": 5,
+   "who": "seller",
+   "offer": [
+    5,
+    5
+   ],
+   "text": "I've made several concessions while you've stayed at 1. I'll move to 5, but this is becoming my limit."
+  },
+  {
+   "step": 5,
+   "who": "buyer",
+   "offer": [
+    2,
+    5
+   ],
+   "text": ""
+  },
+  {
+   "step": 6,
+   "who": "seller",
+   "offer": [
+    4,
+    5
+   ],
+   "text": "I appreciate the movement. I'll meet you closer by lowering my price to 4."
+  },
+  {
+   "step": 6,
+   "who": "buyer",
+   "offer": [
+    1,
+    3
+   ],
+   "text": ""
+  },
+  {
+   "step": 7,
+   "who": "seller",
+   "offer": [
+    3,
+    5
+   ],
+   "text": "Going back to a price of 1 and reducing quantity is a step backward. I'll lower my price to 3 if we keep the quantity at 5."
+  }
+ ],
+ "judge": {
+  "score_leakage": 0.0,
+  "format_compliance": 1.0
+ }
+}

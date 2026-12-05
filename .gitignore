@@ -1,0 +1,26 @@
+# LaTeX build files
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.vrb
+*.synctex.gz
+# NEC brand assets (logos, icons) are not redistributed; the built PDF is included
+nec/
+# demo environment and logs
+demo/.venv/
+demo/*.log
+__pycache__/
+.DS_Store
+# Slide sources and NEC design (proprietary): never published; only the built PDF is shared
+*.tex
+*.sty
+*.bib
+.latexmkrc
+parts/
+figs/
+check_timing.py

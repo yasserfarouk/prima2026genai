@@ -1,0 +1,10 @@
+== TalkingBoulware: agreement=(6, 5) utilities(seller/buyer)=0.69/0.62 steps=10
+   [0] seller-d4f0fb47-f770-4976-8c21-f4c212693fe9: (10, 5)  "I'm offering (10, 5), which provides the highest utility of 1.0 for both issues—this maximizes value for you and me."
+   [1] seller-d4f0fb47-f770-4976-8c21-f4c212693fe9: (10, 5)  "I'm offering (10, 5), which provides the highest utility of 1.0 for you—this is the best possible outcome we can achieve together."
+   [2] seller-d4f0fb47-f770-4976-8c21-f4c212693fe9: (10, 5)  "I'm offering (10, 5), which provides a utility of 1.0—maximizing value for both parties while meeting my reserved threshold of -0.138."
+   [3] seller-d4f0fb47-f770-4976-8c21-f4c212693fe9: (10, 5)  "I'm offering (10, 5), which provides a utility of 1.0—exactly my best possible outcome. This meets my reserved value of -0.138 and ensures a strong, fair deal f"
+   [4] seller-d4f0fb47-f770-4976-8c21-f4c212693fe9: (10, 5)  "I'm offering (10, 5), which provides the highest utility of 1.0 for you—exactly matching my best possible outcome."
+   [5] seller-d4f0fb47-f770-4976-8c21-f4c212693fe9: (9, 5)  "I'm offering (9, 5) which yields a utility of 0.923—well above our reserved value of -0.138. This reflects a strong, balanced proposal that meets your interests"
+   [6] seller-d4f0fb47-f770-4976-8c21-f4c212693fe9: (8, 5)  "I'm offering (8, 5) which yields a utility of 0.846 for you—well above my reserved value of -0.138. This is a fair and strong proposal that meets my minimum thr"
+   [7] seller-d4f0fb47-f770-4976-8c21-f4c212693fe9: (7, 5)  "I'm offering (7, 5) which yields a utility of 0.77—well above my reserved value of -0.138. This is a strong, fair proposal that meets my minimum threshold."
+   [8] seller-d4f0fb47-f770-4976-8c21-f4c212693fe9: (8, 2)  "I'm offering (8, 2) which yields a utility of 0.615 for you. This is well above my reserved value of -0.138, so it's a strong, fair proposal."

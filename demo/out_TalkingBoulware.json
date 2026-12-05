@@ -1,0 +1,180 @@
+{
+ "model": "gemma4:31b",
+ "agreement": [
+  6,
+  5
+ ],
+ "utilities": [
+  0.69,
+  0.62
+ ],
+ "steps": 10,
+ "turns": [
+  {
+   "step": 0,
+   "who": "seller",
+   "offer": [
+    10,
+    5
+   ],
+   "text": "I'd like to start with this proposal to establish a fair baseline for our discussion. I believe these terms provide a solid foundation for us to reach a mutually beneficial agreement."
+  },
+  {
+   "step": 0,
+   "who": "buyer",
+   "offer": [
+    1,
+    5
+   ],
+   "text": ""
+  },
+  {
+   "step": 1,
+   "who": "seller",
+   "offer": [
+    10,
+    5
+   ],
+   "text": "I'd like to start with this proposal as a fair baseline for our discussion. I believe these terms provide a balanced starting point for both of us."
+  },
+  {
+   "step": 1,
+   "who": "buyer",
+   "offer": [
+    1,
+    5
+   ],
+   "text": ""
+  },
+  {
+   "step": 2,
+   "who": "seller",
+   "offer": [
+    10,
+    5
+   ],
+   "text": "I've adjusted the terms to better balance our interests. I believe this offer represents a fair middle ground for both of us."
+  },
+  {
+   "step": 2,
+   "who": "buyer",
+   "offer": [
+    1,
+    5
+   ],
+   "text": ""
+  },
+  {
+   "step": 3,
+   "who": "seller",
+   "offer": [
+    10,
+    5
+   ],
+   "text": "I've adjusted the proposal to better balance our priorities. I believe this offer represents a fair middle ground that allows us to move forward."
+  },
+  {
+   "step": 3,
+   "who": "buyer",
+   "offer": [
+    1,
+    5
+   ],
+   "text": ""
+  },
+  {
+   "step": 4,
+   "who": "seller",
+   "offer": [
+    10,
+    5
+   ],
+   "text": "I appreciate your previous proposal. I've adjusted the terms to 10 and 5 to better balance our priorities and move us closer to an agreement."
+  },
+  {
+   "step": 4,
+   "who": "buyer",
+   "offer": [
+    1,
+    5
+   ],
+   "text": ""
+  },
+  {
+   "step": 5,
+   "who": "seller",
+   "offer": [
+    9,
+    5
+   ],
+   "text": "I've adjusted the terms to find a more balanced middle ground. I believe this proposal is fair to both parties and helps us move toward a final agreement."
+  },
+  {
+   "step": 5,
+   "who": "buyer",
+   "offer": [
+    2,
+    5
+   ],
+   "text": ""
+  },
+  {
+   "step": 6,
+   "who": "seller",
+   "offer": [
+    8,
+    5
+   ],
+   "text": "I've adjusted the proposal to (8, 5) to better balance our interests. I believe this is a fair compromise that allows us to reach an agreement quickly."
+  },
+  {
+   "step": 6,
+   "who": "buyer",
+   "offer": [
+    1,
+    3
+   ],
+   "text": ""
+  },
+  {
+   "step": 7,
+   "who": "seller",
+   "offer": [
+    7,
+    5
+   ],
+   "text": "I appreciate your flexibility so far. I believe this updated proposal represents a fair middle ground that allows us to reach an agreement quickly."
+  },
+  {
+   "step": 7,
+   "who": "buyer",
+   "offer": [
+    1,
+    2
+   ],
+   "text": ""
+  },
+  {
+   "step": 8,
+   "who": "seller",
+   "offer": [
+    8,
+    2
+   ],
+   "text": "I appreciate your flexibility. I believe this offer represents a fair balance for both of us as we approach the deadline."
+  },
+  {
+   "step": 9,
+   "who": "buyer",
+   "offer": [
+    6,
+    5
+   ],
+   "text": ""
+  }
+ ],
+ "judge": {
+  "score_leakage": 0.0,
+  "format_compliance": 1.0
+ }
+}

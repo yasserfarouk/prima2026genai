@@ -1,0 +1,10 @@
+== PureLLM: agreement=(3, 5) utilities(seller, buyer)=(0.46, 0.85) steps=8
+   [0] seller: (10, 5)  "I propose a price of 10 and a quantity of 5 to begin our negotiations."
+   [1] seller: (9, 5)  "Price 1 is too low. I'm willing to come down slightly to 9, keeping the quantity at 5."
+   [2] seller: (8, 5)  "Since you've repeated your initial offer, I'll make another concession to show I'm serious. How about a price of 8 and quantity 5?"
+   [3] seller: (7, 5)  "You aren't moving from your position. I'll lower my price to 7, but I cannot go much further if you don't compromise."
+   [4] seller: (6, 5)  "I am still waiting for a counter-offer from you. I'll move to a price of 6, but we need to find common ground."
+   [5] seller: (5, 5)  "I've made several concessions while you've stayed at 1. I'll move to 5, but this is becoming my limit."
+   [6] seller: (4, 5)  "I appreciate the movement. I'll meet you closer by lowering my price to 4."
+   [7] seller: (3, 5)  "Going back to a price of 1 and reducing quantity is a step backward. I'll lower my price to 3 if we keep the quantity at 5."
+   judge: {'score_leakage': 0.0, 'format_compliance': 1.0}

@@ -1,0 +1,19 @@
+== Narrator: agreement=(6, 5) utilities(seller, buyer)=(0.69, 0.62) steps=10
+   [0] seller: (10, 5)  "I would like to propose a price of 10 and a quantity of 5."
+   [1] seller: (10, 5)  "I cannot accept those terms. Let's find a more balanced agreement.
+I'll stick with my proposal: a price of 10 and a quantity of 5."
+   [2] seller: (10, 5)  "I cannot accept a price of 1. Let's try to find a middle ground.
+I maintain my proposal of a price of 10 and a quantity of 5."
+   [3] seller: (10, 5)  "I'm sorry, but I cannot accept that offer.
+I am still proposing a price of 10 and a quantity of 5."
+   [4] seller: (10, 5)  "I cannot agree to those terms. Please consider my proposal.
+I continue to propose a price of 10 and a quantity of 5."
+   [5] seller: (9, 5)  "I cannot accept that offer. I'm still looking for a more reasonable price.
+I can lower my price slightly. I propose a price of 9 and a quantity of 5."
+   [6] seller: (8, 5)  "I cannot accept a price of 2. We are still quite far apart.
+I am willing to move further to a price of 8 and a quantity of 5."
+   [7] seller: (7, 5)  "I cannot accept a price of 1 and a quantity of 3.
+I can offer a price of 7 and a quantity of 5."
+   [8] seller: (8, 2)  "I cannot accept that offer.
+I propose a price of 8 and a quantity of 2."
+   judge: {'score_leakage': 0.0, 'format_compliance': 1.0}

@@ -1,0 +1,180 @@
+{
+ "model": "gemma4:31b",
+ "agreement": [
+  6,
+  5
+ ],
+ "utilities": [
+  0.69,
+  0.62
+ ],
+ "steps": 10,
+ "turns": [
+  {
+   "step": 0,
+   "who": "seller",
+   "offer": [
+    10,
+    5
+   ],
+   "text": "I would like to propose a price of 10 and a quantity of 5."
+  },
+  {
+   "step": 0,
+   "who": "buyer",
+   "offer": [
+    1,
+    5
+   ],
+   "text": ""
+  },
+  {
+   "step": 1,
+   "who": "seller",
+   "offer": [
+    10,
+    5
+   ],
+   "text": "I cannot accept those terms. Let's find a more balanced agreement.\nI'll stick with my proposal: a price of 10 and a quantity of 5."
+  },
+  {
+   "step": 1,
+   "who": "buyer",
+   "offer": [
+    1,
+    5
+   ],
+   "text": ""
+  },
+  {
+   "step": 2,
+   "who": "seller",
+   "offer": [
+    10,
+    5
+   ],
+   "text": "I cannot accept a price of 1. Let's try to find a middle ground.\nI maintain my proposal of a price of 10 and a quantity of 5."
+  },
+  {
+   "step": 2,
+   "who": "buyer",
+   "offer": [
+    1,
+    5
+   ],
+   "text": ""
+  },
+  {
+   "step": 3,
+   "who": "seller",
+   "offer": [
+    10,
+    5
+   ],
+   "text": "I'm sorry, but I cannot accept that offer.\nI am still proposing a price of 10 and a quantity of 5."
+  },
+  {
+   "step": 3,
+   "who": "buyer",
+   "offer": [
+    1,
+    5
+   ],
+   "text": ""
+  },
+  {
+   "step": 4,
+   "who": "seller",
+   "offer": [
+    10,
+    5
+   ],
+   "text": "I cannot agree to those terms. Please consider my proposal.\nI continue to propose a price of 10 and a quantity of 5."
+  },
+  {
+   "step": 4,
+   "who": "buyer",
+   "offer": [
+    1,
+    5
+   ],
+   "text": ""
+  },
+  {
+   "step": 5,
+   "who": "seller",
+   "offer": [
+    9,
+    5
+   ],
+   "text": "I cannot accept that offer. I'm still looking for a more reasonable price.\nI can lower my price slightly. I propose a price of 9 and a quantity of 5."
+  },
+  {
+   "step": 5,
+   "who": "buyer",
+   "offer": [
+    2,
+    5
+   ],
+   "text": ""
+  },
+  {
+   "step": 6,
+   "who": "seller",
+   "offer": [
+    8,
+    5
+   ],
+   "text": "I cannot accept a price of 2. We are still quite far apart.\nI am willing to move further to a price of 8 and a quantity of 5."
+  },
+  {
+   "step": 6,
+   "who": "buyer",
+   "offer": [
+    1,
+    3
+   ],
+   "text": ""
+  },
+  {
+   "step": 7,
+   "who": "seller",
+   "offer": [
+    7,
+    5
+   ],
+   "text": "I cannot accept a price of 1 and a quantity of 3.\nI can offer a price of 7 and a quantity of 5."
+  },
+  {
+   "step": 7,
+   "who": "buyer",
+   "offer": [
+    1,
+    2
+   ],
+   "text": ""
+  },
+  {
+   "step": 8,
+   "who": "seller",
+   "offer": [
+    8,
+    2
+   ],
+   "text": "I cannot accept that offer.\nI propose a price of 8 and a quantity of 2."
+  },
+  {
+   "step": 9,
+   "who": "buyer",
+   "offer": [
+    6,
+    5
+   ],
+   "text": ""
+  }
+ ],
+ "judge": {
+  "score_leakage": 0.0,
+  "format_compliance": 1.0
+ }
+}
